@@ -20,7 +20,7 @@
 #ifndef _ENCODING_H
 #define _ENCODING_H
 
-#include <glib.h> // TODO: ?????  It must to -> .c
+#include <glib.h>
 
 enum {
 	IANA = 0,
