@@ -23,22 +23,24 @@ Features
   * Display line numbers
   * Drag and Drop
   * Printing
+  * Recent files list
+  * Dark theme support
+  * Menu bar toggle (Ctrl+M)
 
 
 Installation
 ============
 
 Leafpad requires GTK+-2.x.x libraries.
-Printing feature requires libgnomeprintui-2.2 optionally.
 
-Simple install procedure:
+From Git repository:
 
-  $ tar xzvf leafpad-x.x.x.tar.gz       # unpack the sources
-  $ cd leafpad-x.x.x                    # change to the toplevel directory
-  $ ./configure                         # run the `configure' script
-  $ make                                # build Leafpad
-  [ Become root if necessary ]
-  # make install-strip                  # install Leafpad
+  $ git clone https://github.com/tarot231/leafpad.git
+  $ cd leafpad
+  $ autoreconf -i
+  $ ./configure
+  $ make
+  $ make install
 
 See the file 'INSTALL' for more detailed information.
 
@@ -64,6 +66,7 @@ Shift-Ctrl-G (Shift-F3)         Find Previous
 Ctrl-H (Ctrl-R)                 Replace
 Ctrl-J                          Jump To
 Ctrl-T                          Always on Top
+Ctrl-M                          Toggle Menu Bar
 Ctrl-Tab                        toggle tab width
 Tab with selection bound        multi-line indent
 Shift-Tab with selection bound  multi-line unindent
