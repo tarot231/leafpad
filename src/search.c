@@ -41,6 +41,7 @@ static gchar *string_find    = NULL;
 static gchar *string_replace = NULL;
 static gboolean match_case, replace_all;//, replace_mode = FALSE;
 
+// Highlight all matched strings in buffer
 static gboolean hlight_searched_strings(GtkTextBuffer *buffer, gchar *str)
 {
 	GtkTextIter iter, start, end;
@@ -80,6 +81,7 @@ static gboolean hlight_searched_strings(GtkTextBuffer *buffer, gchar *str)
 	return retval;
 }
 
+// Perform actual search in specified direction
 gboolean document_search_real(GtkWidget *textview, gint direction)
 {
 	GtkTextIter iter, match_start, match_end;
@@ -93,7 +95,6 @@ gboolean document_search_real(GtkWidget *textview, gint direction)
 	if (!match_case)
 		search_flags = search_flags | GTK_SOURCE_SEARCH_CASE_INSENSITIVE;
 	
-//	if (direction == 0 || !hlight_check_searched())
 	if (direction == 0 || (direction != 2 && !hlight_check_searched()))
 		hlight_searched_strings(GTK_TEXT_VIEW(textview)->buffer, string_find);
 	
@@ -132,7 +133,6 @@ gboolean document_search_real(GtkWidget *textview, gint direction)
 	if (res) {
 		gtk_text_buffer_place_cursor(textbuffer, &match_start);
 		gtk_text_buffer_move_mark_by_name(textbuffer, "insert", &match_end);
-//		gtk_text_view_scroll_to_iter(GTK_TEXT_VIEW(textview), &match_start, 0.1, FALSE, 0.5, 0.5);
 		scroll_to_cursor(textbuffer, 0.05);
 	} 
 	else if (direction == 0)
@@ -142,6 +142,7 @@ gboolean document_search_real(GtkWidget *textview, gint direction)
 	return res;
 }
 
+// Perform replace operation (single or all)
 static gint document_replace_real(GtkWidget *textview)
 {
 	GtkTextIter iter, match_start, match_end, rep_start;
@@ -162,8 +163,6 @@ static gint document_replace_real(GtkWidget *textview)
 		gtk_text_buffer_get_start_iter(textbuffer, &iter);
 		
 		gtk_text_buffer_get_end_iter(textbuffer, &match_end);
-//		gtk_text_buffer_remove_tag_by_name(textbuffer,
-//			"replaced", &iter, &match_end);
 		gtk_text_buffer_remove_all_tags(textbuffer,
 			&iter, &match_end);
 	} else {
@@ -211,6 +210,8 @@ static gint document_replace_real(GtkWidget *textview)
 					continue;
 				}
 			}
+			// Ensure selection is properly set before deletion
+			gtk_text_buffer_select_range(textbuffer, &match_start, &match_end);
 			gtk_text_buffer_delete_selection(textbuffer, TRUE, TRUE);
 			if (strlen(string_replace)) {
 				gtk_text_buffer_get_iter_at_mark(
@@ -274,7 +275,6 @@ static void toggle_sensitivity(GtkWidget *w, gint pos1, gint pos2, gint *pos3)
 			gtk_dialog_set_response_sensitive(GTK_DIALOG(gtk_widget_get_toplevel(w)),
 				GTK_RESPONSE_OK, TRUE);
 		entry_len += pos2;
-//		entry_len = entry_len + pos2;
 	} else {
 		entry_len = entry_len + pos1 - pos2;
 		if (!entry_len)
@@ -442,8 +442,7 @@ void run_dialog_jump_to(GtkWidget *textview)
 		gtk_text_buffer_get_iter_at_line(textbuffer, &iter,
 			gtk_spin_button_get_value_as_int(GTK_SPIN_BUTTON(spinner)) - 1);
 		gtk_text_buffer_place_cursor(textbuffer, &iter);
-//		gtk_text_view_scroll_to_iter(GTK_TEXT_VIEW(textview), &iter, 0.1, FALSE, 0.5, 0.5);
-		scroll_to_cursor(textbuffer, 0.25);
+scroll_to_cursor(textbuffer, 0.25);
 	}
 	
 	gtk_widget_destroy (dialog);
