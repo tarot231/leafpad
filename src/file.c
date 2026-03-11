@@ -162,7 +162,8 @@ force_block_cb_modified_changed(view);
 	
 	force_unblock_cb_modified_changed(view);
 	menu_sensitivity_from_modified_flag(FALSE);
-return 0;
+	
+	return 0;
 }
 
 gint file_save_real(GtkWidget *view, FileInfo *fi)

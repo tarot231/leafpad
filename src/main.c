@@ -373,7 +373,7 @@ gint main(gint argc, gchar **argv)
 			get_default_charset(), NULL, NULL, NULL);
 		g_free(stdin_data);
 	
-gtk_text_buffer_get_start_iter(pub->mw->buffer, &iter);
+		gtk_text_buffer_get_start_iter(pub->mw->buffer, &iter);
 		gtk_text_buffer_insert(pub->mw->buffer, &iter, str, strlen(str));
 		gtk_text_buffer_get_start_iter(pub->mw->buffer, &iter);
 		gtk_text_buffer_place_cursor(pub->mw->buffer, &iter);
