@@ -318,7 +318,7 @@ void on_option_toggle_menubar(void)
 	
 	// Open recent file
 	void on_file_open_recent(gpointer data)
-	{
+{
 		gchar *filename = (gchar *)data;
 		FileInfo *fi;
 	
@@ -351,18 +351,18 @@ void on_option_toggle_menubar(void)
 	void on_option_toggle_theme(void)
 	{
 		GtkSettings *settings;
-	
+		
 		dark_theme_active = !dark_theme_active;
 		settings = gtk_settings_get_default();
-	
+		
 		if (dark_theme_active) {
 			g_object_set(settings, "gtk-application-prefer-dark-theme", TRUE, NULL);
 		} else {
 			g_object_set(settings, "gtk-application-prefer-dark-theme", FALSE, NULL);
 		}
-	}
-	
-	void on_help_about(void){
+	}	
+	void on_help_about(void)
+{
 	const gchar *copyright = "Copyright \xc2\xa9 2004-2025 Tarot Osuji";
 	const gchar *comments = _("GTK+ based simple text editor");
 	const gchar *authors[] = {

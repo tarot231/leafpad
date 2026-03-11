@@ -235,7 +235,7 @@ GtkWidget *create_menu_bar(GtkWidget *window)
 		gchar *label = g_strdup_printf("%d. %s", i, basename);
 		GtkWidget *item = gtk_menu_item_new_with_label(label);
 		g_signal_connect(G_OBJECT(item), "activate",
-			G_CALLBACK(on_file_open_recent), l->data);
+			G_CALLBACK(on_file_open_recent), g_strdup(l->data));
 		gtk_menu_shell_append(GTK_MENU_SHELL(recent_menu), item);
 		gtk_widget_show(item);
 		g_free(label);
