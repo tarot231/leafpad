@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: leafpad 0.8.16\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2008-09-03 21:17+0900\n"
+"POT-Creation-Date: 2026-05-04 15:12+0200\n"
 "PO-Revision-Date: 2019-05-26 15:43+0100\n"
 "Last-Translator: Andrej Kacian <andrej@kacian.sk>\n"
 "Language-Team: Slovak <sk-i18n@lists.linux.sk>\n"
@@ -20,284 +20,279 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: ../src/menu.c:31
+#: src/duplikate_finder.c:158
+msgid "Duplikate Finder"
+msgstr ""
+
+#: src/duplikate_finder.c:170
+msgid "Keine Duplikate gefunden."
+msgstr ""
+
+#: src/duplikate_finder.c:180
+#, c-format
+msgid ""
+"Gefunden: %d Duplikat(e) in %d Zeile(n)\n"
+"Gesamtzahl der zu entfernenden Zeilen: %d"
+msgstr ""
+
+#: src/duplikate_finder.c:206
+msgid "Zeile"
+msgstr ""
+
+#: src/duplikate_finder.c:209
+msgid "Anzahl"
+msgstr ""
+
+#: src/duplikate_finder.c:221
+msgid "Duplikate _entfernen"
+msgstr ""
+
+#: src/menu.c:31
 msgid "/_File"
 msgstr "/_Súbor"
 
-#: ../src/menu.c:33
+#: src/menu.c:33
 msgid "/File/_New"
 msgstr "/Súbor/_Nový"
 
-#: ../src/menu.c:35
+#: src/menu.c:35
 msgid "/File/_Open..."
 msgstr "/Súbor/_Otvoriť"
 
-#: ../src/menu.c:37
+#: src/menu.c:37
 msgid "/File/_Save"
 msgstr "/Súbor/_Uložiť"
 
-#: ../src/menu.c:39
+#: src/menu.c:39
 msgid "/File/Save _As..."
 msgstr "/Súbor/Uložiť _ako..."
 
-#: ../src/menu.c:45
+#: src/menu.c:45
 msgid "/File/Print Pre_view"
 msgstr "/Súbor/Náhľad t_lače..."
 
-#: ../src/menu.c:48
+#: src/menu.c:48
 msgid "/File/_Print..."
 msgstr "/Súbor/_Tlačiť..."
 
-#: ../src/menu.c:55
+#: src/menu.c:55
 msgid "/File/_Quit"
 msgstr "/Súbor/_Koniec"
 
-#: ../src/menu.c:57
+#: src/menu.c:57
 msgid "/_Edit"
 msgstr "/_Upraviť"
 
-#: ../src/menu.c:59
+#: src/menu.c:59
 msgid "/Edit/_Undo"
 msgstr "/Upraviť/Vrátiť _späť"
 
-#: ../src/menu.c:61
+#: src/menu.c:61
 msgid "/Edit/_Redo"
 msgstr "/Upraviť/O_pakovať vrátené"
 
-#: ../src/menu.c:65
+#: src/menu.c:65
 msgid "/Edit/Cu_t"
 msgstr "/Upraviť/_Vystrihnúť"
 
-#: ../src/menu.c:67
+#: src/menu.c:67
 msgid "/Edit/_Copy"
 msgstr "/Upraviť/_Kopírovať"
 
-#: ../src/menu.c:69
+#: src/menu.c:69
 msgid "/Edit/_Paste"
 msgstr "/Upraviť/V_ložiť"
 
-#: ../src/menu.c:71
+#: src/menu.c:71
 msgid "/Edit/_Delete"
 msgstr "/Upraviť/_Odstrániť"
 
-#: ../src/menu.c:75
+#: src/menu.c:75
 msgid "/Edit/Select _All"
 msgstr "/Upraviť/Vybr_ať všetko"
 
-#: ../src/menu.c:77
+#: src/menu.c:77
 msgid "/_Search"
 msgstr "/_Nájsť"
 
-#: ../src/menu.c:79
+#: src/menu.c:79
 msgid "/Search/_Find..."
 msgstr "/Nájsť/_Nájsť"
 
-#: ../src/menu.c:81
+#: src/menu.c:81
 msgid "/Search/Find _Next"
 msgstr "/Nájsť/_Hľadať ďalšie"
 
-#: ../src/menu.c:83
+#: src/menu.c:83
 msgid "/Search/Find _Previous"
 msgstr "/Nájsť/Nájsť pre_dchádzajúce"
 
-#: ../src/menu.c:85
+#: src/menu.c:85
 msgid "/Search/_Replace..."
 msgstr "/Nájsť/N_ahradiť..."
 
-#: ../src/menu.c:89
+#: src/menu.c:89
 msgid "/Search/_Jump To..."
 msgstr "/Nájsť/Prejsť na _riadok"
 
-#: ../src/menu.c:91
+#: src/menu.c:91
+#, fuzzy
+msgid "/Search/_Duplikate Finder..."
+msgstr "/Nájsť/_Nájsť"
+
+#: src/menu.c:93
 msgid "/_Options"
 msgstr "/_Nástroje"
 
-#: ../src/menu.c:93
+#: src/menu.c:95
 msgid "/Options/_Font..."
 msgstr "/Nástroje/_Písmo"
 
-#: ../src/menu.c:95
+#: src/menu.c:97
 msgid "/Options/_Word Wrap"
 msgstr "/Nástroje/_Zalamovanie textu"
 
-#: ../src/menu.c:97
+#: src/menu.c:99
 msgid "/Options/_Line Numbers"
 msgstr "/Nástroje/Zobraziť čísla _riadkov"
 
-#: ../src/menu.c:101
+#: src/menu.c:103
 msgid "/Options/_Auto Indent"
 msgstr "/Nástroje/Povoliť automatické _odsadzovanie"
 
-#: ../src/menu.c:103
+#: src/menu.c:105
 msgid "/_Help"
 msgstr "/_Pomocník"
 
-#: ../src/menu.c:105
+#: src/menu.c:107
 msgid "/Help/_About"
 msgstr "/Pomocník/_O programe"
 
-#: ../src/callback.c:316
+#: src/callback.c:321
 msgid "GTK+ based simple text editor"
 msgstr "Jednoduchý textový editor"
 
-#: ../src/callback.c:321
+#: src/callback.c:326
 msgid "translator-credits"
 msgstr "Peter Chabada"
 
-#: ../src/view.c:62
 #, c-format
-msgid "Save changes to '%s'?"
-msgstr "Uložiť zmeny v dokumente '%s'?"
+#~ msgid "Save changes to '%s'?"
+#~ msgstr "Uložiť zmeny v dokumente '%s'?"
 
-#: ../src/font.c:44
-msgid "Font"
-msgstr "Písmo"
+#~ msgid "Font"
+#~ msgstr "Písmo"
 
-#: ../src/selector.c:99
 #, c-format
-msgid "Current Locale (%s)"
-msgstr "Aktuálne lokálne nastavenie (%s)"
+#~ msgid "Current Locale (%s)"
+#~ msgstr "Aktuálne lokálne nastavenie (%s)"
 
-#: ../src/selector.c:130
-msgid "Other Codeset"
-msgstr "Iné kódovanie znakov"
+#~ msgid "Other Codeset"
+#~ msgstr "Iné kódovanie znakov"
 
-#: ../src/selector.c:170
-msgid "Code_set:"
-msgstr "Znaková _ada:"
+#~ msgid "Code_set:"
+#~ msgstr "Znaková _ada:"
 
-#: ../src/selector.c:192
 #, c-format
-msgid "'%s' is not supported"
-msgstr "'%s' nie je podporovaná"
+#~ msgid "'%s' is not supported"
+#~ msgstr "'%s' nie je podporovaná"
 
-#: ../src/selector.c:253
-msgid "Auto-Detect"
-msgstr "Automaticky"
+#~ msgid "Auto-Detect"
+#~ msgstr "Automaticky"
 
-#: ../src/selector.c:305
-msgid "Open"
-msgstr "Otvoriť"
+#~ msgid "Open"
+#~ msgstr "Otvoriť"
 
-#: ../src/selector.c:305
-msgid "Save As"
-msgstr "Uložiť ako"
+#~ msgid "Save As"
+#~ msgstr "Uložiť ako"
 
-#: ../src/selector.c:329
-msgid "C_haracter Coding:"
-msgstr "_Kódovanie znakov:"
+#~ msgid "C_haracter Coding:"
+#~ msgstr "_Kódovanie znakov:"
 
-#: ../src/selector.c:400
 #, c-format
-msgid "'%s' already exists. Overwrite?"
-msgstr "Súbor '%s' už existuje. Chcete ho nahradiť?"
+#~ msgid "'%s' already exists. Overwrite?"
+#~ msgstr "Súbor '%s' už existuje. Chcete ho nahradiť?"
 
-#: ../src/file.c:55
-msgid "Untitled"
-msgstr "Nepomenovaný dokument"
+#~ msgid "Untitled"
+#~ msgstr "Nepomenovaný dokument"
 
-#: ../src/file.c:212
 #, c-format
-msgid "Can't convert codeset to '%s'"
-msgstr "Nemôžem skonvertovať znakovú sadu na '%s'"
+#~ msgid "Can't convert codeset to '%s'"
+#~ msgstr "Nemôžem skonvertovať znakovú sadu na '%s'"
 
-#: ../src/file.c:225
-msgid "Can't open file to write"
-msgstr "Nemôžem otvoriť súbor na zápis"
+#~ msgid "Can't open file to write"
+#~ msgstr "Nemôžem otvoriť súbor na zápis"
 
-#: ../src/file.c:230
-msgid "Can't write file"
-msgstr "Nemôžem uložiť súbor na disk"
+#~ msgid "Can't write file"
+#~ msgstr "Nemôžem uložiť súbor na disk"
 
-#: ../src/search.c:140
-msgid "Search string not found"
-msgstr "Hľadaný reťazec nenájdený."
+#~ msgid "Search string not found"
+#~ msgstr "Hľadaný reťazec nenájdený."
 
-#: ../src/search.c:193
-msgid "Replace?"
-msgstr "Nahradiť?"
+#~ msgid "Replace?"
+#~ msgstr "Nahradiť?"
 
-#: ../src/search.c:260
 #, c-format
-msgid "%d strings replaced"
-msgstr "Bolo nahradených '%d' reťazcov."
+#~ msgid "%d strings replaced"
+#~ msgstr "Bolo nahradených '%d' reťazcov."
 
-#: ../src/search.c:306
-msgid "Replace"
-msgstr "Nahradiť"
+#~ msgid "Replace"
+#~ msgstr "Nahradiť"
 
-#: ../src/search.c:313
-msgid "Find"
-msgstr "Hľadať"
+#~ msgid "Find"
+#~ msgstr "Hľadať"
 
-#: ../src/search.c:326
-msgid "Fi_nd what:"
-msgstr "Náj_sť:"
+#~ msgid "Fi_nd what:"
+#~ msgstr "Náj_sť:"
 
-#: ../src/search.c:342
-msgid "Re_place with:"
-msgstr "Nahradiť _s:"
+#~ msgid "Re_place with:"
+#~ msgstr "Nahradiť _s:"
 
-#: ../src/search.c:356
-msgid "_Match case"
-msgstr "_Rozlišovať veľkosť písmen"
+#~ msgid "_Match case"
+#~ msgstr "_Rozlišovať veľkosť písmen"
 
-#: ../src/search.c:361
-msgid "Replace _all at once"
-msgstr "Nahradiť _všetko"
+#~ msgid "Replace _all at once"
+#~ msgstr "Nahradiť _všetko"
 
-#: ../src/search.c:412
-msgid "Jump To"
-msgstr "Prejsť na riadok"
+#~ msgid "Jump To"
+#~ msgstr "Prejsť na riadok"
 
-#: ../src/search.c:418
-msgid "_Jump"
-msgstr "_Prejsť na riadok"
+#~ msgid "_Jump"
+#~ msgstr "_Prejsť na riadok"
 
-#: ../src/search.c:425
-msgid "_Line number:"
-msgstr "Číslo _riadku:"
+#~ msgid "_Line number:"
+#~ msgstr "Číslo _riadku:"
 
-#: ../src/about.c:102
-msgid "Credits"
-msgstr "Poďakovanie"
+#~ msgid "Credits"
+#~ msgstr "Poďakovanie"
 
-#: ../src/about.c:137
-msgid "Written by"
-msgstr "Napísal"
+#~ msgid "Written by"
+#~ msgstr "Napísal"
 
-#: ../src/about.c:140
-msgid "Documented by"
-msgstr "Zdokumentoval"
+#~ msgid "Documented by"
+#~ msgstr "Zdokumentoval"
 
-#: ../src/about.c:146
-msgid "Translated by"
-msgstr "Preložil"
+#~ msgid "Translated by"
+#~ msgstr "Preložil"
 
-#: ../src/about.c:197
-msgid "C_redits"
-msgstr "_Poďakovanie"
+#~ msgid "C_redits"
+#~ msgstr "_Poďakovanie"
 
-#: ../src/about.c:199
-msgid "_Credits"
-msgstr "_Poďakovanie"
+#~ msgid "_Credits"
+#~ msgstr "_Poďakovanie"
 
-#: ../src/about.c:209
 #, c-format
-msgid "About %s"
-msgstr "O %s"
+#~ msgid "About %s"
+#~ msgstr "O %s"
 
-#: ../src/gnomeprint.c:261
-msgid "Print"
-msgstr "Tlač"
+#~ msgid "Print"
+#~ msgstr "Tlač"
 
-#: ../src/gnomeprint.c:291
-msgid "Print Preview"
-msgstr "Náhľad tlače"
+#~ msgid "Print Preview"
+#~ msgstr "Náhľad tlače"
 
-#: ../data/leafpad.desktop.in.h:1
-msgid "Simple text editor"
-msgstr "Jednoduchý textový editor"
+#~ msgid "Simple text editor"
+#~ msgstr "Jednoduchý textový editor"
 
 #~ msgid "Can't convert codeset to current locale"
 #~ msgstr "Nemôžem skonvertovať znakovú sadu do lokálneho nastavenia"

@@ -261,6 +261,11 @@ void on_search_jump_to(void)
 	run_dialog_jump_to(pub->mw->view);
 }
 
+void on_search_find_duplicates(void)
+{
+	run_dialog_duplikate_finder(pub->mw->view);
+}
+
 void on_option_font(void)
 {
 	change_text_font_by_selector(pub->mw->view);

@@ -6,295 +6,290 @@ msgid ""
 msgstr ""
 "Project-Id-Version: leafpad 0.8.16\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2008-09-03 21:17+0900\n"
+"POT-Creation-Date: 2026-05-04 15:12+0200\n"
 "PO-Revision-Date: 2019-08-13 18:32+0200\n"
 "Last-Translator: Imre Kristoffer Eilertsen <imreeil42@gmail.com>\n"
 "Language-Team: Norwegian Bokmaal <i18n-nb@lister.ping.uio.no>\n"
 "Language: nb\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 2.2.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../src/menu.c:31
+#: src/duplikate_finder.c:158
+msgid "Duplikate Finder"
+msgstr ""
+
+#: src/duplikate_finder.c:170
+msgid "Keine Duplikate gefunden."
+msgstr ""
+
+#: src/duplikate_finder.c:180
+#, c-format
+msgid ""
+"Gefunden: %d Duplikat(e) in %d Zeile(n)\n"
+"Gesamtzahl der zu entfernenden Zeilen: %d"
+msgstr ""
+
+#: src/duplikate_finder.c:206
+msgid "Zeile"
+msgstr ""
+
+#: src/duplikate_finder.c:209
+msgid "Anzahl"
+msgstr ""
+
+#: src/duplikate_finder.c:221
+msgid "Duplikate _entfernen"
+msgstr ""
+
+#: src/menu.c:31
 msgid "/_File"
 msgstr "/_Fil"
 
-#: ../src/menu.c:33
+#: src/menu.c:33
 msgid "/File/_New"
 msgstr "/Fil/_Ny"
 
-#: ../src/menu.c:35
+#: src/menu.c:35
 msgid "/File/_Open..."
 msgstr "/Fil/_Åpne …"
 
-#: ../src/menu.c:37
+#: src/menu.c:37
 msgid "/File/_Save"
 msgstr "/Fil/_Lagre"
 
-#: ../src/menu.c:39
+#: src/menu.c:39
 msgid "/File/Save _As..."
 msgstr "/Fil/Lagre _som…"
 
-#: ../src/menu.c:45
+#: src/menu.c:45
 msgid "/File/Print Pre_view"
 msgstr "/Fil/Forhåndsvis utskrift"
 
-#: ../src/menu.c:48
+#: src/menu.c:48
 msgid "/File/_Print..."
 msgstr "/Fil/_Skriv ut …"
 
-#: ../src/menu.c:55
+#: src/menu.c:55
 msgid "/File/_Quit"
 msgstr "/Fil/_Avslutt"
 
-#: ../src/menu.c:57
+#: src/menu.c:57
 msgid "/_Edit"
 msgstr "/_Rediger"
 
-#: ../src/menu.c:59
+#: src/menu.c:59
 msgid "/Edit/_Undo"
 msgstr "/Rediger/_Angre"
 
-#: ../src/menu.c:61
+#: src/menu.c:61
 msgid "/Edit/_Redo"
 msgstr "/Rediger/Omgjør"
 
-#: ../src/menu.c:65
+#: src/menu.c:65
 msgid "/Edit/Cu_t"
 msgstr "/Rediger/Klipp u_t"
 
-#: ../src/menu.c:67
+#: src/menu.c:67
 msgid "/Edit/_Copy"
 msgstr "/Rediger/_Kopier"
 
-#: ../src/menu.c:69
+#: src/menu.c:69
 msgid "/Edit/_Paste"
 msgstr "/Rediger/_Lim inn"
 
-#: ../src/menu.c:71
+#: src/menu.c:71
 msgid "/Edit/_Delete"
 msgstr "/Rediger/_Slett"
 
-#: ../src/menu.c:75
+#: src/menu.c:75
 msgid "/Edit/Select _All"
 msgstr "/Rediger/Velg _alle"
 
-#: ../src/menu.c:77
+#: src/menu.c:77
 msgid "/_Search"
 msgstr "/_Søk"
 
-#: ../src/menu.c:79
+#: src/menu.c:79
 msgid "/Search/_Find..."
 msgstr "/Søk/_Finn …"
 
-#: ../src/menu.c:81
+#: src/menu.c:81
 msgid "/Search/Find _Next"
 msgstr "/Søk/Finn _neste"
 
-#: ../src/menu.c:83
+#: src/menu.c:83
 msgid "/Search/Find _Previous"
 msgstr "/Søk/Finn _forrige"
 
-#: ../src/menu.c:85
+#: src/menu.c:85
 msgid "/Search/_Replace..."
 msgstr "/Søk/_Erstatt …"
 
-#: ../src/menu.c:89
+#: src/menu.c:89
 msgid "/Search/_Jump To..."
 msgstr "/Søk/_Hopp til …"
 
-#: ../src/menu.c:91
+#: src/menu.c:91
+#, fuzzy
+msgid "/Search/_Duplikate Finder..."
+msgstr "/Søk/_Finn …"
+
+#: src/menu.c:93
 msgid "/_Options"
 msgstr "/_Innstillinger"
 
-#: ../src/menu.c:93
+#: src/menu.c:95
 msgid "/Options/_Font..."
 msgstr "/Innstillinger/_Skrifttype …"
 
-#: ../src/menu.c:95
+#: src/menu.c:97
 msgid "/Options/_Word Wrap"
 msgstr "/Innstillinger/_Ordbryting"
 
-#: ../src/menu.c:97
+#: src/menu.c:99
 msgid "/Options/_Line Numbers"
 msgstr "/Innstillinger/_Nummererte linjer"
 
-#: ../src/menu.c:101
+#: src/menu.c:103
 msgid "/Options/_Auto Indent"
 msgstr "/Innstillinger/_Auto-innrykking"
 
-#: ../src/menu.c:103
+#: src/menu.c:105
 msgid "/_Help"
 msgstr "/_Hjelp"
 
-#: ../src/menu.c:105
+#: src/menu.c:107
 msgid "/Help/_About"
 msgstr "/Hjelp/_Om"
 
-#: ../src/callback.c:316
+#: src/callback.c:321
 msgid "GTK+ based simple text editor"
 msgstr "GTK+-basert enkel tekstredigerer"
 
-#: ../src/callback.c:321
+#: src/callback.c:326
 msgid "translator-credits"
 msgstr ""
 "Imre Kristoffer Eilertsen <imreeil42@gmail.com>\n"
 "Send feilmeldinger og kommentarer til <i18n-nb@lister.ping.uio.no>"
 
-#: ../src/view.c:62
 #, c-format
-msgid "Save changes to '%s'?"
-msgstr "Vil du lagre endringene til '%s'?"
+#~ msgid "Save changes to '%s'?"
+#~ msgstr "Vil du lagre endringene til '%s'?"
 
-#: ../src/font.c:44
-msgid "Font"
-msgstr "Skrift"
+#~ msgid "Font"
+#~ msgstr "Skrift"
 
-#: ../src/selector.c:99
 #, c-format
-msgid "Current Locale (%s)"
-msgstr "Nåværende områdeinnstilling (%s)"
+#~ msgid "Current Locale (%s)"
+#~ msgstr "Nåværende områdeinnstilling (%s)"
 
-#: ../src/selector.c:130
-msgid "Other Codeset"
-msgstr "Annet kodesett"
+#~ msgid "Other Codeset"
+#~ msgstr "Annet kodesett"
 
-#: ../src/selector.c:170
-msgid "Code_set:"
-msgstr "Kode_sett:"
+#~ msgid "Code_set:"
+#~ msgstr "Kode_sett:"
 
-#: ../src/selector.c:192
 #, c-format
-msgid "'%s' is not supported"
-msgstr "'%s' er ikke støttet"
+#~ msgid "'%s' is not supported"
+#~ msgstr "'%s' er ikke støttet"
 
-#: ../src/selector.c:253
-msgid "Auto-Detect"
-msgstr "Auto-oppdag"
+#~ msgid "Auto-Detect"
+#~ msgstr "Auto-oppdag"
 
-#: ../src/selector.c:305
-msgid "Open"
-msgstr "Åpne"
+#~ msgid "Open"
+#~ msgstr "Åpne"
 
-#: ../src/selector.c:305
-msgid "Save As"
-msgstr "Lagre som"
+#~ msgid "Save As"
+#~ msgstr "Lagre som"
 
-#: ../src/selector.c:329
-msgid "C_haracter Coding:"
-msgstr "T_egnkoding:"
+#~ msgid "C_haracter Coding:"
+#~ msgstr "T_egnkoding:"
 
-#: ../src/selector.c:400
 #, c-format
-msgid "'%s' already exists. Overwrite?"
-msgstr "'%s' finnes allerede. Vil du overskrive den?"
+#~ msgid "'%s' already exists. Overwrite?"
+#~ msgstr "'%s' finnes allerede. Vil du overskrive den?"
 
-#: ../src/file.c:55
-msgid "Untitled"
-msgstr "Navnløs"
+#~ msgid "Untitled"
+#~ msgstr "Navnløs"
 
-#: ../src/file.c:212
 #, c-format
-msgid "Can't convert codeset to '%s'"
-msgstr "Kan ikke konvertere kodesettet til '%s'"
+#~ msgid "Can't convert codeset to '%s'"
+#~ msgstr "Kan ikke konvertere kodesettet til '%s'"
 
-#: ../src/file.c:225
-msgid "Can't open file to write"
-msgstr "Kan ikke åpne filen i lagringsbar tilstand"
+#~ msgid "Can't open file to write"
+#~ msgstr "Kan ikke åpne filen i lagringsbar tilstand"
 
-#: ../src/file.c:230
-msgid "Can't write file"
-msgstr "Kan ikke lagre til filen"
+#~ msgid "Can't write file"
+#~ msgstr "Kan ikke lagre til filen"
 
-#: ../src/search.c:140
-msgid "Search string not found"
-msgstr "Søkestrengen ble ikke funnet"
+#~ msgid "Search string not found"
+#~ msgstr "Søkestrengen ble ikke funnet"
 
-#: ../src/search.c:193
-msgid "Replace?"
-msgstr "Vil du erstatte den?"
+#~ msgid "Replace?"
+#~ msgstr "Vil du erstatte den?"
 
-#: ../src/search.c:260
 #, c-format
-msgid "%d strings replaced"
-msgstr "%d strenger ble erstattet"
+#~ msgid "%d strings replaced"
+#~ msgstr "%d strenger ble erstattet"
 
-#: ../src/search.c:306
-msgid "Replace"
-msgstr "Erstatt"
+#~ msgid "Replace"
+#~ msgstr "Erstatt"
 
-#: ../src/search.c:313
-msgid "Find"
-msgstr "Finn"
+#~ msgid "Find"
+#~ msgstr "Finn"
 
-#: ../src/search.c:326
-msgid "Fi_nd what:"
-msgstr "Fi_nn:"
+#~ msgid "Fi_nd what:"
+#~ msgstr "Fi_nn:"
 
-#: ../src/search.c:342
-msgid "Re_place with:"
-msgstr "Er_statt med:"
+#~ msgid "Re_place with:"
+#~ msgstr "Er_statt med:"
 
-#: ../src/search.c:356
-msgid "_Match case"
-msgstr "_Skill mellom små/store bokstaver"
+#~ msgid "_Match case"
+#~ msgstr "_Skill mellom små/store bokstaver"
 
-#: ../src/search.c:361
-msgid "Replace _all at once"
-msgstr "Erstatt _alle på en gang"
+#~ msgid "Replace _all at once"
+#~ msgstr "Erstatt _alle på en gang"
 
-#: ../src/search.c:412
-msgid "Jump To"
-msgstr "Hopp til"
+#~ msgid "Jump To"
+#~ msgstr "Hopp til"
 
-#: ../src/search.c:418
-msgid "_Jump"
-msgstr "_Hopp"
+#~ msgid "_Jump"
+#~ msgstr "_Hopp"
 
-#: ../src/search.c:425
-msgid "_Line number:"
-msgstr "_Linjenummer:"
+#~ msgid "_Line number:"
+#~ msgstr "_Linjenummer:"
 
-#: ../src/about.c:102
-msgid "Credits"
-msgstr "Takk til"
+#~ msgid "Credits"
+#~ msgstr "Takk til"
 
-#: ../src/about.c:137
-msgid "Written by"
-msgstr "Skrevet av"
+#~ msgid "Written by"
+#~ msgstr "Skrevet av"
 
-#: ../src/about.c:140
-msgid "Documented by"
-msgstr "Dokumentert av"
+#~ msgid "Documented by"
+#~ msgstr "Dokumentert av"
 
-#: ../src/about.c:146
-msgid "Translated by"
-msgstr "Oversatt av"
+#~ msgid "Translated by"
+#~ msgstr "Oversatt av"
 
-#: ../src/about.c:197
-msgid "C_redits"
-msgstr "T_akk til"
+#~ msgid "C_redits"
+#~ msgstr "T_akk til"
 
-#: ../src/about.c:199
-msgid "_Credits"
-msgstr "_Takk til"
+#~ msgid "_Credits"
+#~ msgstr "_Takk til"
 
-#: ../src/about.c:209
 #, c-format
-msgid "About %s"
-msgstr "Om %s"
+#~ msgid "About %s"
+#~ msgstr "Om %s"
 
-#: ../src/gnomeprint.c:261
-msgid "Print"
-msgstr "Skriv ut"
+#~ msgid "Print"
+#~ msgstr "Skriv ut"
 
-#: ../src/gnomeprint.c:291
-msgid "Print Preview"
-msgstr "Forhåndsvis utskrift"
+#~ msgid "Print Preview"
+#~ msgstr "Forhåndsvis utskrift"
 
-#: ../data/leafpad.desktop.in.h:1
-msgid "Simple text editor"
-msgstr "Enkel tekstredigerer"
+#~ msgid "Simple text editor"
+#~ msgstr "Enkel tekstredigerer"

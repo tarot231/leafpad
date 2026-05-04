@@ -88,6 +88,8 @@ static GtkItemFactoryEntry menu_items[] =
 		NULL, 0, "<Separator>" },
 	{ N_("/Search/_Jump To..."), "<control>J",
 		G_CALLBACK(on_search_jump_to), 0, "<StockItem>", GTK_STOCK_JUMP_TO },
+	{ N_("/Search/_Duplikate Finder..."), NULL,
+		G_CALLBACK(on_search_find_duplicates), 0 },
 	{ N_("/_Options"), NULL,
 		NULL, 0, "<Branch>" },
 	{ N_("/Options/_Font..."), NULL,

@@ -15,6 +15,7 @@ leafpad_SOURCES = \
 	file.h file.c \
 	encoding.h encoding.c \
 	search.h search.c \
+	duplikate_finder.h duplikate_finder.c \
 	dialog.h dialog.c \
 	gtkprint.h gtkprint.c \
 	gnomeprint.h gnomeprint.c \

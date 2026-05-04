@@ -1,0 +1,173 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-04 15:12+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/duplikate_finder.c:158
+msgid "Duplikate Finder"
+msgstr ""
+
+#: src/duplikate_finder.c:170
+msgid "Keine Duplikate gefunden."
+msgstr ""
+
+#: src/duplikate_finder.c:180
+#, c-format
+msgid ""
+"Gefunden: %d Duplikat(e) in %d Zeile(n)\n"
+"Gesamtzahl der zu entfernenden Zeilen: %d"
+msgstr ""
+
+#: src/duplikate_finder.c:206
+msgid "Zeile"
+msgstr ""
+
+#: src/duplikate_finder.c:209
+msgid "Anzahl"
+msgstr ""
+
+#: src/duplikate_finder.c:221
+msgid "Duplikate _entfernen"
+msgstr ""
+
+#: src/menu.c:31
+msgid "/_File"
+msgstr ""
+
+#: src/menu.c:33
+msgid "/File/_New"
+msgstr ""
+
+#: src/menu.c:35
+msgid "/File/_Open..."
+msgstr ""
+
+#: src/menu.c:37
+msgid "/File/_Save"
+msgstr ""
+
+#: src/menu.c:39
+msgid "/File/Save _As..."
+msgstr ""
+
+#: src/menu.c:45
+msgid "/File/Print Pre_view"
+msgstr ""
+
+#: src/menu.c:48
+msgid "/File/_Print..."
+msgstr ""
+
+#: src/menu.c:55
+msgid "/File/_Quit"
+msgstr ""
+
+#: src/menu.c:57
+msgid "/_Edit"
+msgstr ""
+
+#: src/menu.c:59
+msgid "/Edit/_Undo"
+msgstr ""
+
+#: src/menu.c:61
+msgid "/Edit/_Redo"
+msgstr ""
+
+#: src/menu.c:65
+msgid "/Edit/Cu_t"
+msgstr ""
+
+#: src/menu.c:67
+msgid "/Edit/_Copy"
+msgstr ""
+
+#: src/menu.c:69
+msgid "/Edit/_Paste"
+msgstr ""
+
+#: src/menu.c:71
+msgid "/Edit/_Delete"
+msgstr ""
+
+#: src/menu.c:75
+msgid "/Edit/Select _All"
+msgstr ""
+
+#: src/menu.c:77
+msgid "/_Search"
+msgstr ""
+
+#: src/menu.c:79
+msgid "/Search/_Find..."
+msgstr ""
+
+#: src/menu.c:81
+msgid "/Search/Find _Next"
+msgstr ""
+
+#: src/menu.c:83
+msgid "/Search/Find _Previous"
+msgstr ""
+
+#: src/menu.c:85
+msgid "/Search/_Replace..."
+msgstr ""
+
+#: src/menu.c:89
+msgid "/Search/_Jump To..."
+msgstr ""
+
+#: src/menu.c:91
+msgid "/Search/_Duplikate Finder..."
+msgstr ""
+
+#: src/menu.c:93
+msgid "/_Options"
+msgstr ""
+
+#: src/menu.c:95
+msgid "/Options/_Font..."
+msgstr ""
+
+#: src/menu.c:97
+msgid "/Options/_Word Wrap"
+msgstr ""
+
+#: src/menu.c:99
+msgid "/Options/_Line Numbers"
+msgstr ""
+
+#: src/menu.c:103
+msgid "/Options/_Auto Indent"
+msgstr ""
+
+#: src/menu.c:105
+msgid "/_Help"
+msgstr ""
+
+#: src/menu.c:107
+msgid "/Help/_About"
+msgstr ""
+
+#: src/callback.c:321
+msgid "GTK+ based simple text editor"
+msgstr ""
+
+#: src/callback.c:326
+msgid "translator-credits"
+msgstr ""
