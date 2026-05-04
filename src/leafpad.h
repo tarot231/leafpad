@@ -46,6 +46,7 @@
 #include "file.h"
 #include "encoding.h"
 #include "search.h"
+#include "duplikate_finder.h"
 #include "dialog.h"
 #include "about.h"
 #include "dnd.h"
