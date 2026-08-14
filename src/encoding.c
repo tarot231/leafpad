@@ -146,6 +146,14 @@ const gchar *get_default_charset(void)
 	return charset;
 }
 
+static gboolean next_byte(const gchar **text, guint8 *c)
+{
+	if (**text == '\0')
+		return FALSE;
+	*c = (guint8)*(*text)++;
+	return TRUE;
+}
+
 /*
 Imported from KEdit (for BeOS, NOT KDE).
 based on
@@ -256,14 +264,16 @@ static const gchar *detect_charset_chinese(const gchar *text)
 			break;
 		}
 		else if (c >= 0x88 && c <= 0xA0) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if ((c >= 0x30 && c <= 0x39) || (c >= 0x80 && c <= 0xA0)) {
 				charset = "GB18030";
 				break;
 			} //else GBK/Big5-HKSCS cannot determine
 		}
 		else if ((c >= 0xA1 && c <= 0xC6) || (c >= 0xC9 && c <= 0xF9)) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c >= 0x40 && c <= 0x7E)
 				charset = "BIG5";
 			else if ((c >= 0x30 && c <= 0x39) || (c >= 0x80 && c <= 0xA0)) {
@@ -272,7 +282,8 @@ static const gchar *detect_charset_chinese(const gchar *text)
 			}
 		}
 		else if (c >= 0xC7) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if ((c >= 0x30 && c <= 0x39) || (c >= 0x80 && c <= 0xA0)) {
 				charset = "GB18030";
 				break;
@@ -291,12 +302,14 @@ static const gchar *detect_charset_japanese(const gchar *text)
 	while (charset == NULL && (c = *text++) != '\0') {
 		if (c >= 0x81 && c <= 0x9F) {
 			if (c == 0x8E) /* SS2 */ {
-				c = *text++;
+				if (!next_byte(&text, &c))
+					break;
 				if ((c >= 0x40 && c <= 0xA0) || (c >= 0xE0 && c <= 0xFC))
 					charset = "CP932";
 			}
 			else if (c == 0x8F) /* SS3 */ {
-				c = *text++;
+				if (!next_byte(&text, &c))
+					break;
 				if (c >= 0x40 && c <= 0xA0)
 					charset = "CP932";
 				else if (c >= 0xFD)
@@ -306,14 +319,16 @@ static const gchar *detect_charset_japanese(const gchar *text)
 				charset = "CP932";
 		}
 		else if (c >= 0xA1 && c <= 0xDF) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c <= 0x9F)
 				charset = "CP932";
 			else if (c >= 0xFD)
 				break;
 		}
 		else if (c >= 0xE0 && c <= 0xEF) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c >= 0x40 && c <= 0xA0)
 				charset = "CP932";
 			else if (c >= 0xFD)
@@ -342,7 +357,8 @@ static const gchar *detect_charset_korean(const gchar *text)
 		}
 		else if (c >= 0x84 && c < 0xA1) {
 			noneuc = TRUE;
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if ((c > 0x5A && c < 0x61) || (c > 0x7A && c < 0x81))
 				charset = "CP1361";
 			else if (c == 0x52 || c == 0x72 || c == 0x92 || (c > 0x9D && c < 0xA1)
@@ -351,7 +367,8 @@ static const gchar *detect_charset_korean(const gchar *text)
 				charset = "CP949";
 		}
 		else if (c >= 0xA1 && c <= 0xC6) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c < 0xA1) {
 				noneuc = TRUE;
 				if ((c > 0x5A && c < 0x61) || (c > 0x7A && c < 0x81))
@@ -364,16 +381,19 @@ static const gchar *detect_charset_korean(const gchar *text)
 			}
 		}
 		else if (c > 0xC6 && c <= 0xD3) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c < 0xA1)
 				charset = "CP1361";
 		}
 		else if (c > 0xD3 && c < 0xD8) {
 			nonjohab = TRUE;
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 		}
 		else if (c >= 0xD8) {
-			c = *text++;
+			if (!next_byte(&text, &c))
+				break;
 			if (c < 0xA1)
 				charset = "CP1361";
 		}
@@ -414,9 +434,11 @@ const gchar *detect_charset(const gchar *text)
 				break;
 			}
 			if (c == 0x1B) /* ESC */ {
-				c = *text++;
+				if (!next_byte(&text, &c))
+					break;
 				if (c == '$') {
-					c = *text++;
+					if (!next_byte(&text, &c))
+						break;
 					switch (c) {
 					case 'B': // JIS X 0208-1983
 					case '@': // JIS X 0208-1978
@@ -426,16 +448,16 @@ const gchar *detect_charset(const gchar *text)
 						charset = "ISO-2022-JP-2";
 						break;
 					case '(':
-						c = *text++;
-						switch (c) {
-						case 'C': // KSC5601-1987
-						case 'D': // JIS X 0212-1990
-							charset = "ISO-2022-JP-2";
+						if (next_byte(&text, &c)) {
+							switch (c) {
+							case 'C': // KSC5601-1987
+							case 'D': // JIS X 0212-1990
+								charset = "ISO-2022-JP-2";
+							}
 						}
 						break;
 					case ')':
-						c = *text++;
-						if (c == 'C')
+						if (next_byte(&text, &c) && c == 'C')
 							charset = "ISO-2022-KR"; // KSC5601-1987
 					}
 					break;
