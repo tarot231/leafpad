@@ -90,10 +90,8 @@ static void dnd_drag_data_recieved_handler(GtkWidget *widget,
 	static gboolean flag_called_once = FALSE;
 	gchar **files;
 	gchar *filename;
-	gchar *comline;
+	gchar *child_argv[3];
 	gint i = 0, j = 0;
-	gchar *filename_sh;
-	gchar **strs;
 #ifdef ENABLE_CSDI
 	j = 1;
 #endif
@@ -145,17 +143,11 @@ DV({
 			else {
 				if (i + j == 1)
 					save_config_file();
-				if (strstr(filename, " ")) {
-					strs = g_strsplit(filename, " ", -1);
-					filename_sh = g_strjoinv("\\ ", strs);
-					g_strfreev(strs);
-				} else
-					filename_sh = g_strdup(filename);
-				comline = g_strdup_printf("%s %s", PACKAGE, filename_sh);
-DV(g_print(">%s\n", comline));
-				g_free(filename_sh);
-				g_spawn_command_line_async(comline, NULL);
-				g_free(comline);
+				child_argv[0] = (gchar *)PACKAGE;
+				child_argv[1] = filename;
+				child_argv[2] = NULL;
+				g_spawn_async(NULL, child_argv, NULL, G_SPAWN_SEARCH_PATH,
+					NULL, NULL, NULL, NULL);
 			}
 			g_free(filename);
 			i++;
@@ -225,4 +217,3 @@ DV(g_print("%s\n", name));
 */	
 	return flag;
 }
-
